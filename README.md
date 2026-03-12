@@ -1,2 +1,2 @@
 # Pitch-Venture
-Platform to raise funds for startups
+Platform to raise funds for startups.
