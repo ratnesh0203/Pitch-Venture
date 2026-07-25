@@ -2,47 +2,62 @@
 
 <div align="center">
 
-### Empowering Startups. Connecting Investors.
+<h3>Empowering Startups. Connecting Investors.</h3>
 
-A modern startup discovery and investment platform where entrepreneurs can showcase innovative ideas and investors can explore promising ventures through an interactive and responsive web application.
+A modern startup discovery and investment platform where entrepreneurs can showcase innovative ideas and investors can discover, analyze, and support promising ventures through an intuitive and responsive web application.
 
-![React](https://img.shields.io/badge/React-18-blue?logo=react)
-![Vite](https://img.shields.io/badge/Vite-5-purple?logo=vite)
-![Redux](https://img.shields.io/badge/Redux-Toolkit-764ABC?logo=redux)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38BDF8?logo=tailwindcss)
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Visit%20Now-success?style=for-the-badge)](https://pitch-venture-lxo6.vercel.app/)
+
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)
+![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?logo=redux)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38BDF8?logo=tailwindcss)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 </div>
 
 ---
 
-## 📖 Overview
+# 🌐 Live Demo
 
-Pitch Venture is a modern crowdfunding and startup networking platform that bridges the gap between startup founders and investors. The platform enables entrepreneurs to present their ideas, while investors can discover, analyze, and support innovative startups through an intuitive dashboard.
+### 🚀 Try the application here
 
-The project is built using **React**, **Vite**, **Redux Toolkit**, and **Tailwind CSS**, delivering a fast, scalable, and responsive user experience.
+### 👉 https://pitch-venture-lxo6.vercel.app/
+
+Explore startup listings, investor dashboards, founder dashboards, funding statistics, and an interactive modern UI.
 
 ---
 
-## ✨ Features
+# 📖 About The Project
 
-- 🔐 User Authentication
-- 👨‍💼 Founder & Investor Dashboards
+Pitch Venture is a modern startup investment platform designed to connect entrepreneurs with potential investors.
+
+The platform enables startup founders to showcase innovative business ideas while allowing investors to discover promising startups, monitor funding progress, and explore investment opportunities through a clean and responsive interface.
+
+Built with **React**, **Vite**, **Redux Toolkit**, and **Tailwind CSS**, the application focuses on performance, scalability, and an engaging user experience.
+
+---
+
+# ✨ Features
+
+- 🔐 Secure User Authentication
+- 👨‍💼 Founder Dashboard
+- 💰 Investor Dashboard
 - 🚀 Startup Listing & Details
-- 🔍 Search Startups
-- 📊 Investment Analytics using Recharts
-- 📈 Funding Statistics & Progress Charts
+- 🔍 Startup Search
+- 📈 Funding Analytics
+- 📊 Interactive Charts using Recharts
 - ⚡ Redux Toolkit State Management
-- 🌐 API Integration using Axios
-- 📱 Fully Responsive Design
-- 🎨 Modern UI with Tailwind CSS
+- 🌐 REST API Integration using Axios
 - 🔔 Toast Notifications
-- 🎥 Interactive UI Components
-- 🌍 Client-side Routing
+- 📱 Fully Responsive Design
+- 🎨 Modern Tailwind CSS UI
+- 🎥 Interactive Components
+- ⚙️ Optimized with Vite
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
 ### Frontend
 
@@ -57,13 +72,16 @@ The project is built using **React**, **Vite**, **Redux Toolkit**, and **Tailwin
 - Redux Thunk
 - React Redux
 
-### Data & APIs
+### API Integration
 
 - Axios
 
-### Visualization
+### Data Visualization
 
 - Recharts
+
+### 3D Graphics
+
 - Three.js
 - React Three Fiber
 - Drei
@@ -78,18 +96,21 @@ The project is built using **React**, **Vite**, **Redux Toolkit**, and **Tailwin
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
-```
-Pitch_Venture/
+```text
+Pitch_Venture
 │
-├── public/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── redux/
-│   ├── services/
-│   ├── assets/
+├── public
+│   └── screenshots
+│
+├── src
+│   ├── assets
+│   ├── components
+│   ├── pages
+│   ├── redux
+│   ├── services
+│   ├── utils
 │   └── App.jsx
 │
 ├── package.json
@@ -101,85 +122,105 @@ Pitch_Venture/
 
 ---
 
-## ⚙️ Installation
+# ⚙️ Installation
 
-### Clone the Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/ratnesh0203/Pitch-Venture.git
+```
 
+Move into project folder
+
+```bash
 cd Pitch_Venture
 ```
 
-### Install Dependencies
+Install dependencies
 
 ```bash
 npm install
 ```
 
-### Start Development Server
+Start development server
 
 ```bash
 npm run dev
 ```
 
-The application will be available at:
+Open
 
-```
+```text
 http://localhost:5173
 ```
 
 ---
 
-## 📦 Available Scripts
+# 📦 Available Scripts
 
 | Command | Description |
 |----------|-------------|
-| `npm run dev` | Starts development server |
-| `npm run build` | Builds production version |
-| `npm run preview` | Preview production build |
-| `npm run lint` | Runs ESLint |
+| npm run dev | Starts development server |
+| npm run build | Builds production app |
+| npm run preview | Preview production build |
+| npm run lint | Run ESLint |
 
 ---
 
-## 📸 Screenshots
+# 📸 Screenshots
 
-Add screenshots here.
+---
 
-```
-public/screenshots/home.png
+## 🏠 Home Page
 
-public/screenshots/dashboard.png
-
-public/screenshots/startup-details.png
-```
-
-Example:
-
-```md
 ![Home](public/screenshots/home.png)
-```
 
 ---
 
-## 🚀 Future Improvements
+## 🔐 Login Page
 
-- AI Startup Recommendation System
+![Login](public/screenshots/login.png)
+
+---
+
+## 🚀 Startup Details
+
+![Startup Details](public/screenshots/startup-details.png)
+
+---
+
+## 👨‍💼 Founder Dashboard
+
+![Founder Dashboard](public/screenshots/founder-dashboard.png)
+
+---
+
+## 💰 Investor Dashboard
+
+![Investor Dashboard](public/screenshots/investor-dashboard.png)
+
+---
+
+# 🚀 Future Enhancements
+
+- AI Startup Recommendation
 - Payment Gateway Integration
 - Real-time Chat
-- Investor Portfolio Management
+- Investor Portfolio
 - Startup Bookmarking
 - Email Notifications
 - Admin Dashboard
 - Dark Mode
+- Role Based Access Control
+- Analytics Dashboard
 
 ---
 
-## 🤝 Contributing
+# 🤝 Contributing
 
-Contributions are welcome!
+Contributions are always welcome.
 
-1. Fork this repository
+1. Fork the repository
 
 2. Create your feature branch
 
@@ -190,10 +231,10 @@ git checkout -b feature/your-feature
 3. Commit your changes
 
 ```bash
-git commit -m "Add new feature"
+git commit -m "Add your feature"
 ```
 
-4. Push to GitHub
+4. Push to your branch
 
 ```bash
 git push origin feature/your-feature
@@ -203,23 +244,40 @@ git push origin feature/your-feature
 
 ---
 
-## 📄 License
+# 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
 
-See the LICENSE file for more details.
-
----
-
-## 👨‍💻 Author
-
-**Jagdamba Prashad Mishra**
-
-- GitHub: https://github.com/ratnesh0203
-- Portfolio: https://ratnesh0203.github.io/Portfolio-Website/
+See the **LICENSE** file for more information.
 
 ---
 
-## ⭐ Support
+# 👨‍💻 Author
+
+### Jagdamba Prashad Mishra 
+
+**Portfolio**
+
+https://ratnesh0203.github.io/Portfolio-Website/
+
+**GitHub**
+
+https://github.com/ratnesh0203
+
+---
+
+# ⭐ Show Your Support
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
+
+It helps others discover the project and motivates further development.
+
+---
+
+<div align="center">
+
+### Thanks for visiting ❤️
+
+Made with React ⚛️ + Vite ⚡ + Tailwind CSS 🎨
+
+</div>
